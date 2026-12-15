@@ -16,7 +16,7 @@ export default memo(function TopBar() {
     <header className="top">
       <div className="lvl" aria-label={'Level ' + level}>{level}</div>
       <div className="brand" style={{ flex: 1, minWidth: 0 }}>
-        <L size={16} style={{ display: 'inline', verticalAlign: '-2px', marginRight: 6, color: 'var(--muted)' }} />
+        <img src="/icons/icon-192.png" alt="" width="22" height="22" style={{ borderRadius: 6, marginRight: 8, display: 'block', flexShrink: 0 }} />
         {name || 'Burger Tycoon'}
       </div>
       <div className="cash">
