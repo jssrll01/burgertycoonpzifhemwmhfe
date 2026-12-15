@@ -14,9 +14,9 @@ export default memo(function TopBar() {
   const L = (LOGOS.find((l) => l.v === logo) || LOGOS[0]).icon;
   return (
     <header className="top">
-      <div className="lvl" aria-label={'Level ' + level}>{level}</div>
+      <div className="lvl" role="img" aria-label={'Level ' + level} style={{ background: 'none', border: 'none', boxShadow: 'none', padding: 0, overflow: 'hidden' }}>
+      </div>
       <div className="brand" style={{ flex: 1, minWidth: 0 }}>
-        <img src="/icons/icon-192.png" alt="" width="22" height="22" style={{ borderRadius: 6, marginRight: 8, display: 'block', flexShrink: 0 }} />
         {name || 'Burger Tycoon'}
       </div>
       <div className="cash">
