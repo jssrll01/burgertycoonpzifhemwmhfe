@@ -1,0 +1,26 @@
+:root{--bg:#1f130b;--surface:#2c1c11;--surface2:#3a2617;--line:#4d3523;--text:#fff3e2;--muted:#c9ab8a;--cream:#fff3e2;--ink:#3b2312;
+--accent:#ff8a1f;--accent-hi:#ffa24d;--accent-lo:#e06f08;--on-accent:#2a1405;--gold:#ffc83d;--gold-lo:#e0a80f;--red:#e5392b;--green:#4cc36b;
+--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--r1:8px;--r2:14px;--r3:20px;--r4:28px;
+--sh1:0 1px 2px rgba(0,0,0,.35);--sh2:0 4px 14px rgba(0,0,0,.35);--sh3:0 14px 36px rgba(0,0,0,.5);
+--font-display:'Baloo 2','Nunito',ui-rounded,'Trebuchet MS',system-ui,sans-serif;
+--font-ui:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+--nav-h:64px;--top-h:56px;--pad:16px;
+--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);--sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px);
+--ease:cubic-bezier(.2,.8,.2,1);--spring:cubic-bezier(.34,1.56,.64,1)}
+html[data-density="compact"]{--pad:10px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;touch-action:manipulation}
+html,body,#root{margin:0;height:100%;background:var(--bg);color:var(--text);overscroll-behavior:none}
+body{font-family:var(--font-ui);font-size:15px;line-height:1.4;-webkit-font-smoothing:antialiased;user-select:none;-webkit-user-select:none;overflow:hidden}
+input,textarea{user-select:text;-webkit-user-select:text;font:inherit;color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-appearance:none;appearance:none}
+h1,h2,h3{font-family:var(--font-display);margin:0;font-weight:800;line-height:1.15}
+h1{font-size:26px}h2{font-size:20px}h3{font-size:16px}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+svg{display:block;max-width:100%}
+.num{font-variant-numeric:tabular-nums}
+.muted{color:var(--muted)}.small{font-size:12px}
+.gold{color:var(--gold)}.red{color:var(--red)}.green{color:var(--green)}
+:focus-visible{outline:2px solid var(--accent-hi);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+::-webkit-scrollbar{width:0;height:0}
